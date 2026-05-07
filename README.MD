@@ -11,7 +11,3 @@
 - FRAME WORCK `KARATE`
 - OPCIÓN 1 DE APIS
 - [Documentacion](api\README.MD)
-
-
-URL  : https://api.demoblaze.com/signup
-URL  : https://api.demoblaze.com/login

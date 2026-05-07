@@ -38,7 +38,7 @@ Crear un archivo `cypress.env.json` en la raíz del proyecto con las credenciale
 Abre el Cypress Test Runner para ejecutar pruebas visualmente:
 
 ```bash
-npm run open
+npm run cy:open
 ```
 
 1. Se abrirá la ventana de Cypress
@@ -46,12 +46,12 @@ npm run open
 3. Elige el navegador (Chrome, Edge, Electron)
 4. Haz clic en el archivo de prueba (`.cy.js`) que desees ejecutar
 
-### Sin Interfaz (Headless Mode)
+### Sin Interfaz
 
 Ejecuta todas las pruebas en modo headless (útil para CI/CD):
 
 ```bash
-npm run test
+npm run cy:test
 ```
 
 
